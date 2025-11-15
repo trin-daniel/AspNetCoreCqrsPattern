@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "scOu/gcNe6VL0hD6JN3yLyTVaITLCQdpwXcH16CmkXY=",
+  "Source": "AspNetCoreCqrsPattern.WebApi",
+  "BasePath": "_content/AspNetCoreCqrsPattern.WebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

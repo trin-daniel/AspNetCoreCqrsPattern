@@ -1,0 +1,11 @@
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/bin/Debug/net9.0/AspNetCoreCqrsPattern.Domain.deps.json
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/bin/Debug/net9.0/AspNetCoreCqrsPattern.Domain.dll
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/bin/Debug/net9.0/AspNetCoreCqrsPattern.Domain.pdb
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/obj/Debug/net9.0/AspNetCoreCqrsPattern.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/obj/Debug/net9.0/AspNetCoreCqrsPattern.Domain.AssemblyInfoInputs.cache
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/obj/Debug/net9.0/AspNetCoreCqrsPattern.Domain.AssemblyInfo.cs
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/obj/Debug/net9.0/AspNetCoreCqrsPattern.Domain.csproj.CoreCompileInputs.cache
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/obj/Debug/net9.0/AspNetCoreCqrsPattern.Domain.dll
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/obj/Debug/net9.0/refint/AspNetCoreCqrsPattern.Domain.dll
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/obj/Debug/net9.0/AspNetCoreCqrsPattern.Domain.pdb
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Domain/obj/Debug/net9.0/ref/AspNetCoreCqrsPattern.Domain.dll

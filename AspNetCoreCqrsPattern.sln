@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetCoreCqrsPattern.Domain", "src\AspNetCoreCqrsPattern.Domain\AspNetCoreCqrsPattern.Domain.csproj", "{E9D470E9-4DC1-469C-8710-61B2671C2DE9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetCoreCqrsPattern.Application", "src\AspNetCoreCqrsPattern.Application\AspNetCoreCqrsPattern.Application.csproj", "{E03BE23C-0397-455D-8137-8C55BF97F476}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetCoreCqrsPattern.Infrastructure", "src\AspNetCoreCqrsPattern.Infrastructure\AspNetCoreCqrsPattern.Infrastructure.csproj", "{6B2641ED-DC82-4FC3-BBBE-87C461020510}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetCoreCqrsPattern.CrossCutting", "src\AspNetCoreCqrsPattern.CrossCutting\AspNetCoreCqrsPattern.CrossCutting.csproj", "{EF93878B-B8DE-4413-8FE5-E771B4A5343C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetCoreCqrsPattern.WebApi", "src\AspNetCoreCqrsPattern.WebApi\AspNetCoreCqrsPattern.WebApi.csproj", "{9D21954D-7258-4CE6-919E-1ADD02D4CC40}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E9D470E9-4DC1-469C-8710-61B2671C2DE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9D470E9-4DC1-469C-8710-61B2671C2DE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9D470E9-4DC1-469C-8710-61B2671C2DE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9D470E9-4DC1-469C-8710-61B2671C2DE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E03BE23C-0397-455D-8137-8C55BF97F476}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E03BE23C-0397-455D-8137-8C55BF97F476}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E03BE23C-0397-455D-8137-8C55BF97F476}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E03BE23C-0397-455D-8137-8C55BF97F476}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B2641ED-DC82-4FC3-BBBE-87C461020510}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B2641ED-DC82-4FC3-BBBE-87C461020510}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B2641ED-DC82-4FC3-BBBE-87C461020510}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B2641ED-DC82-4FC3-BBBE-87C461020510}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF93878B-B8DE-4413-8FE5-E771B4A5343C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF93878B-B8DE-4413-8FE5-E771B4A5343C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF93878B-B8DE-4413-8FE5-E771B4A5343C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF93878B-B8DE-4413-8FE5-E771B4A5343C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D21954D-7258-4CE6-919E-1ADD02D4CC40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D21954D-7258-4CE6-919E-1ADD02D4CC40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D21954D-7258-4CE6-919E-1ADD02D4CC40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D21954D-7258-4CE6-919E-1ADD02D4CC40}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

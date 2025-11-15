@@ -1,0 +1,15 @@
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/bin/Debug/net9.0/AspNetCoreCqrsPattern.Application.deps.json
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/bin/Debug/net9.0/AspNetCoreCqrsPattern.Application.dll
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/bin/Debug/net9.0/AspNetCoreCqrsPattern.Application.pdb
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/bin/Debug/net9.0/AspNetCoreCqrsPattern.Domain.dll
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/bin/Debug/net9.0/AspNetCoreCqrsPattern.Domain.pdb
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/obj/Debug/net9.0/AspNetCoreCqrsPattern.Application.csproj.AssemblyReference.cache
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/obj/Debug/net9.0/AspNetCoreCqrsPattern.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/obj/Debug/net9.0/AspNetCoreCqrsPattern.Application.AssemblyInfoInputs.cache
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/obj/Debug/net9.0/AspNetCoreCqrsPattern.Application.AssemblyInfo.cs
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/obj/Debug/net9.0/AspNetCoreCqrsPattern.Application.csproj.CoreCompileInputs.cache
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/obj/Debug/net9.0/AspNetCo.634F03CC.Up2Date
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/obj/Debug/net9.0/AspNetCoreCqrsPattern.Application.dll
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/obj/Debug/net9.0/refint/AspNetCoreCqrsPattern.Application.dll
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/obj/Debug/net9.0/AspNetCoreCqrsPattern.Application.pdb
+/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/obj/Debug/net9.0/ref/AspNetCoreCqrsPattern.Application.dll

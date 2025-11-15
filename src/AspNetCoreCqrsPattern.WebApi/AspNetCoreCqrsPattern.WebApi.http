@@ -1,0 +1,6 @@
+@AspNetCoreCqrsPattern.WebApi_HostAddress = http://localhost:5033
+
+GET {{AspNetCoreCqrsPattern.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

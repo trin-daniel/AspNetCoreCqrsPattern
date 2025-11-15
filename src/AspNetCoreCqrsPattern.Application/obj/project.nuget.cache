@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "JEPgW8UcaMM=",
+  "success": true,
+  "projectFilePath": "/home/trin_danniel/Documents/AspNetCoreCqrsPattern/src/AspNetCoreCqrsPattern.Application/AspNetCoreCqrsPattern.Application.csproj",
+  "expectedPackageFiles": [
+    "/home/trin_danniel/.nuget/packages/fluentvalidation/12.1.0/fluentvalidation.12.1.0.nupkg.sha512",
+    "/home/trin_danniel/.nuget/packages/fluentvalidation.dependencyinjectionextensions/12.1.0/fluentvalidation.dependencyinjectionextensions.12.1.0.nupkg.sha512",
+    "/home/trin_danniel/.nuget/packages/mediatr/12.5.0/mediatr.12.5.0.nupkg.sha512",
+    "/home/trin_danniel/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/home/trin_danniel/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
